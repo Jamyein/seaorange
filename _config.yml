@@ -1,0 +1,22 @@
+# main menu navigation
+
+site:
+  avatar: /img/avator.avif # head portrait.
+
+homelink: /index.html
+
+link:
+  enable: true # true to enable the social media link, show you link to it.
+  rss: /rss.xml
+  github: https://github.com/Jamyein
+  about: /about/index.html
+
+favicon: /img/favicon.ico # you can change to you ico
+
+waline: 
+  enable: false # true to enable the waline
+  serverURL: https://waline-1-z7968183.deta.app/ # your comment server url
+
+since: 2023
+
+ 

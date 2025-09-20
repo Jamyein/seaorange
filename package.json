@@ -1,0 +1,17 @@
+{
+  "name": "hey",
+  "version": "0.4.0",
+  "description": "",
+  "private": true,
+  "keywords": [
+    "hey",
+    "Hexo",
+    "Themes"
+  ],
+  "author": {
+    "email": "myein@citrusea.cc",
+    "name": "myein",
+    "url": "https://citrusea.cc"
+  },
+  "license": "MIT"
+}

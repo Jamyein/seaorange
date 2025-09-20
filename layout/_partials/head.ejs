@@ -1,0 +1,14 @@
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
+<meta name="description" content="<%= config.description %>">
+<meta name="keywords" content="<%= config.keywords %>">
+<title>
+  <% if (page.title) { %>
+    <%= page.title %>|<% } %><%= config.title %>
+</title>
+
+<link rel="icon" href="<%- url_for('/img/favicon.ico')%>">
+<%- css('css/main-mini.css') %> 
+<%- css('css/post-mini.css') %> 
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
